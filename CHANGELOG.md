@@ -6,7 +6,7 @@
 
 ## [1.2.0] - 2026-10-30
 
-- Show the command field on IDEA 2026.2 via `getAuthParams` (replaces removed `AuthWidgetBuilder` API).
+- Build against IntelliJ Platform 2026.2 (build 262); the command field is still contributed through `AuthWidgetBuilder.configureWidget`.
 
 ## [1.1.0] - 2025-12-11
 

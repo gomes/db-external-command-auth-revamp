@@ -35,6 +35,9 @@ repositories {
 dependencies {
     implementation(libs.kotlinx.serialization.json)
     testRuntimeOnly("junit:junit:4.13.2")
+    // The IntelliJ Platform 2026.2 JUnit5 test framework brings JUnit Jupiter 6, while Kotest still
+    // resolves JUnit Platform 1.13; align them so the Jupiter engine can discover tests.
+    testRuntimeOnly(platform(libs.junit.bom))
     testImplementation(libs.kotest.runner.junit5)
 
     // IntelliJ Platform Gradle Plugin Dependencies Extension - read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-dependencies-extension.html
