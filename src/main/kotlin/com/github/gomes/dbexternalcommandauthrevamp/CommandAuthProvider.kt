@@ -1,4 +1,4 @@
-package com.github.liff.dbexternalcommandauth
+package com.github.gomes.dbexternalcommandauthrevamp
 
 import com.intellij.database.dataSource.DatabaseAuthProvider
 import com.intellij.database.dataSource.DatabaseAuthProviderParam
@@ -55,7 +55,7 @@ class CommandAuthProvider : DatabaseAuthProvider {
             )
         }
 
-    override fun getId(): String = "external-command"
+    override fun getId(): String = "external-command-revamp"
 
     override fun getDisplayName(): String = MyBundle.message("name")
 }

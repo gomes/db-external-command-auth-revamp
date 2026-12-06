@@ -1,8 +1,8 @@
-# db-external-command-auth
+# db-external-command-auth-revamp
 
-![Build](https://github.com/liff/db-external-command-auth/workflows/Build/badge.svg)
-[![Version](https://img.shields.io/jetbrains/plugin/v/23933.svg)](https://plugins.jetbrains.com/plugin/23933)
-[![Downloads](https://img.shields.io/jetbrains/plugin/d/23933.svg)](https://plugins.jetbrains.com/plugin/23933)
+Fork of [liff/db-external-command-auth](https://github.com/liff/db-external-command-auth) updated for IntelliJ Platform 2026.2+.
+It uses its own plugin id (`com.github.gomes.dbexternalcommandauthrevamp`) and auth provider id (`external-command-revamp`),
+so it can be installed side by side with the original plugin.
 
 <!-- Plugin description -->
 Use an external command to acquire database connection credentials.
@@ -40,14 +40,9 @@ Username: username
 
 ## Installation
 
-- Using the IDE built-in plugin system:
-  
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "db-external-command-auth"</kbd> >
-  <kbd>Install</kbd>
-  
 - Manually:
 
-  Download the [latest release](https://github.com/liff/db-external-command-auth/releases/latest) and install it manually using
+  Build with `./gradlew buildPlugin` (the zip lands in `build/distributions/`) and install it using
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
 
 

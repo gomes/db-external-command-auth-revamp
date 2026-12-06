@@ -1,4 +1,4 @@
-package com.github.liff.dbexternalcommandauth
+package com.github.gomes.dbexternalcommandauthrevamp
 
 import com.intellij.credentialStore.Credentials
 import com.intellij.util.io.awaitExit
