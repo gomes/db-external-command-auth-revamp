@@ -2,7 +2,7 @@
 <idea-plugin>
     <id>com.github.gomes.dbexternalcommandauthrevamp</id>
     <name>External Command Database Authentication (Revamp)</name>
-    <vendor url="https://github.com/gomes">gomes (fork of Olli Helenius's db-external-command-auth)</vendor>
+    <vendor url="https://github.com/gomes">Diogo Gomes</vendor>
 
     <depends>com.intellij.modules.platform</depends>
     <depends>com.intellij.database</depends>

@@ -83,6 +83,8 @@ my-secret-tool get prod-db --json | jq '{data: {username: .user, password: .pass
 - An IDE started from the Dock or Toolbox may not have your shell's `PATH`. If a tool is not found, use its full path,
   for example `/opt/homebrew/bin/aws`.
 - If the command exits with a non-zero status, its error output is shown as the connection error.
+
+Based on [db-external-command-auth](https://github.com/liff/db-external-command-auth) by Olli Helenius.
 <!-- Plugin description end -->
 
 ## Installation
