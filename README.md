@@ -5,6 +5,8 @@ It uses its own plugin id (`com.github.gomes.dbexternalcommandauthrevamp`) and a
 so it can be installed side by side with the original plugin.
 
 <!-- Plugin description -->
+![External Command authentication in the data source settings](https://raw.githubusercontent.com/gomes/db-external-command-auth-revamp/main/docs/example.png)
+
 Get database credentials from an external command instead of storing them in the IDE.
 
 Pick **External Command** as the data source's *Authentication* and type a shell command in the **Command** field.
