@@ -6,7 +6,8 @@
 
 ## [1.2.0] - 2026-10-30
 
-- Build against IntelliJ Platform 2026.2 (build 262); the command field is still contributed through `AuthWidgetBuilder.configureWidget`.
+- Show the command field on 2026.3 (build 263) via `getAuthParams`, which replaces the removed `AuthWidgetBuilder.configureWidget` API.
+- Require IntelliJ Platform 2026.3 or newer.
 
 ## [1.1.0] - 2025-12-11
 
