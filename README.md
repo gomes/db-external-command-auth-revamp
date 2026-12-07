@@ -84,7 +84,8 @@ my-secret-tool get prod-db --json | jq '{data: {username: .user, password: .pass
   for example `/opt/homebrew/bin/aws`.
 - If the command exits with a non-zero status, its error output is shown as the connection error.
 
-Based on [db-external-command-auth](https://github.com/liff/db-external-command-auth) by Olli Helenius.
+This plugin is a fork of [db-external-command-auth](https://github.com/liff/db-external-command-auth) by Olli Helenius,
+which had not been updated for the 2026.3 IDEs and no longer showed the Command field there.
 <!-- Plugin description end -->
 
 ## Installation
