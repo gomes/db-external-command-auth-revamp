@@ -8,6 +8,7 @@
 
 - Show the command field on 2026.3 (build 263) via `getAuthParams`, which replaces the removed `AuthWidgetBuilder.configureWidget` API.
 - Require IntelliJ Platform 2026.3 or newer.
+- Rewrite the plugin description with examples for Vault, pass, 1Password, macOS Keychain, AWS RDS IAM, Cloud SQL IAM and jq.
 
 ## [1.1.0] - 2025-12-11
 
