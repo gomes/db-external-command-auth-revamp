@@ -1,4 +1,4 @@
-package com.github.gomes.dbexternalcommandauthrevamp
+package com.github.gomes.externalcommanddatabaseauth
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls

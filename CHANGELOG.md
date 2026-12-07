@@ -1,6 +1,6 @@
 <!-- Keep a Changelog guide -> https://keepachangelog.com -->
 
-# db-external-command-auth Changelog
+# External Command Database Auth Changelog
 
 ## [Unreleased]
 

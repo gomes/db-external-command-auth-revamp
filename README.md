@@ -1,11 +1,11 @@
-# db-external-command-auth-revamp
+# External Command Database Auth
 
 Fork of [liff/db-external-command-auth](https://github.com/liff/db-external-command-auth) updated for IntelliJ Platform 2026.3+.
-It uses its own plugin id (`com.github.gomes.dbexternalcommandauthrevamp`) and auth provider id (`external-command-revamp`),
+It uses its own plugin id (`com.github.gomes.externalcommanddatabaseauth`) and auth provider id (`external-command-database-auth`),
 so it can be installed side by side with the original plugin.
 
 <!-- Plugin description -->
-![External Command authentication in the data source settings](https://raw.githubusercontent.com/gomes/db-external-command-auth-revamp/main/docs/example.png)
+![External Command authentication in the data source settings](https://raw.githubusercontent.com/gomes/external-command-database-auth/main/docs/example.png)
 
 Get database credentials from an external command instead of storing them in the IDE.
 
