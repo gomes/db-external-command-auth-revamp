@@ -1,7 +1,7 @@
 # External Command Database Auth
 
 Fork of [liff/db-external-command-auth](https://github.com/liff/db-external-command-auth) updated for IntelliJ Platform 2026.3+.
-It uses its own plugin id (`com.github.gomes.dbexternalcommandauthrevamp`) and auth provider id (`external-command-revamp`),
+It uses its own plugin id (`com.github.gomes.externalcommanddatabaseauth`) and auth provider id (`external-command-database-auth`),
 so it can be installed side by side with the original plugin.
 
 <!-- Plugin description -->

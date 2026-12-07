@@ -1,4 +1,4 @@
-package com.github.gomes.dbexternalcommandauthrevamp
+package com.github.gomes.externalcommanddatabaseauth
 
 import com.intellij.credentialStore.Credentials
 import io.kotest.core.spec.style.StringSpec
